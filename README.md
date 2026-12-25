@@ -32,13 +32,3 @@ High-performance URL shortener and click analytics REST API built with **FastAPI
 ---
 
 ## Project Structure
-
-```text
-.
-├── alembic/          # Database migrations
-├── app/              # FastAPI application (core, db, models, routers, schemas, services)
-├── tests/            # Automated tests (Pytest)
-├── alembic.ini
-├── requirements.txt
-└── vercel.json
-```

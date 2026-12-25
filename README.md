@@ -30,5 +30,3 @@ High-performance URL shortener and click analytics REST API built with **FastAPI
 | `GET`  | `/health`                 | Check PostgreSQL and Redis connectivity                           |
 
 ---
-
-## Project Structure
